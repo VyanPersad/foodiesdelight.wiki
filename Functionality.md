@@ -71,3 +71,23 @@ User Roles were broken down into four types:
 * Admin (Executive Chef)
 * * email: tctheman@hotmail.com
 * * password: $uper$ecret15
+
+## Search
+Search is enabled within the sidebar of the website. It is done by configuring the sidebar.php file however the actual search widget is enabled via the WordPress admin menu.
+
+## Plugins Used
+
+* Members
+
+* Advanced Custom Field
+
+* Superb Social Share and Buttons
+
+* Bbpress
+
+* Hover effects
+
+* All in one wpmigration
+
+* Post type archive descriptions
+
